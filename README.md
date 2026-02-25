@@ -21,8 +21,6 @@ Pipeline này giúp xử lý ảnh rất lớn mà vẫn dùng được mô hìn
 - Bước 3 - Ghép ảnh (Merge/Stitch)
 - Cách hoạt động ghép overlap
 - Lỗi thường gặp
-- Gợi ý cải tiến
-- License
 
 ## Giới thiệu
 
@@ -61,8 +59,7 @@ project/
 ## Yêu cầu hệ thống
 
 - Python 3.9+ (khuyến nghị 3.10/3.11)
-- Windows/Linux đều được
-- CUDA (tuỳ chọn) để detect nhanh hơn
+
 
 Các thư viện chính:
 - opencv-python
@@ -72,17 +69,8 @@ Các thư viện chính:
 
 ## Cài đặt
 
-### 1) Tạo môi trường ảo (khuyến nghị)
 
-Windows (venv)
-python -m venv .venv
-.venv\Scripts\activate
-
-Conda
-conda create -n tree_det python=3.10 -y
-conda activate tree_det
-
-### 2) Cài dependencies
+### 1) Cài dependencies
 pip install ultralytics opencv-python numpy PyQt5
 
 ## Naming convention
