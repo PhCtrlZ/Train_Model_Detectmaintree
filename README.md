@@ -183,3 +183,14 @@ Cách xử lý: luôn tạo và dùng manifest.json. Nếu rebuild mapping bằn
 Nguyên nhân: crop có filter xanh (GREEN_THRESHOLD) -> patch bị loại.
 Cách xử lý: dùng manifest để ghép chuẩn.
 
+## Ví dụ cụ thể   
+   
+1)Ảnh cắt  (cắt 1 ảnh to thành rất nhiều ảnh nhỏ nên đây chỉ là ví dụ thôi)
+<img width="775" height="781" alt="image" src="https://github.com/user-attachments/assets/70b46ede-698c-48de-a637-de18940ca497" />
+2)Ảnh detect (cắt 1 ảnh to thành rất nhiều ảnh nhỏ nên đây chỉ là ví dụ thôi)
+<img width="785" height="783" alt="image" src="https://github.com/user-attachments/assets/8c06263b-00d5-4876-9a00-842cddc58054" />
+3)Ảnh ghép lại thành ảnh lớn
+<img width="1147" height="772" alt="image" src="https://github.com/user-attachments/assets/f0a8e293-c6e2-48cb-84b9-ac3dbba27bbf" />
+## Drive ảnh kết quả và file best.pt
+https://drive.google.com/drive/folders/15Jul2CvJedP5KzN14YH5DQD-umGN8WRe?usp=sharing
+
